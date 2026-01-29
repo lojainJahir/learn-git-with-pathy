@@ -1,0 +1,21 @@
+##Important Things I Learned from the Basic Git & GitHub Course
+
+Learned basic Git command-line commands and what each command does.
+
+Understood how Git tracks changes using add and commit.
+
+Learned the difference between Git and GitHub:
+
+Git: a local version control system.
+
+GitHub: an online platform to host and share Git repositories.
+
+Learned the difference between a file and a folder:
+
+File: stores data or code.
+
+Folder: organizes files.
+
+Learned how to install Git on my system.
+
+Learned how to install and use Visual Studio Code (VS Code).
